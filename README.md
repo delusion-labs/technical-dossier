@@ -19,6 +19,13 @@
 | **FORMAL VERIFICATION** | Rust, Lean 4 | `—` | *Crypto Modules* | Cryptographic verification primitives (`ECDSAVerifier`, `MerkleTree`, ZK/FHE/PQ) and formal proofs → [Security & Formal Methods](docs/security-audits-ens-gmx.md) |
 | **TOTAL PORTFOLIO** | **Multi-Language** | **`2.592`** | **`576.778`** | **Full-Stack Systems, Software Architecture, Applied Cryptography & Forensics** |
 
+### Additional R&D & Corporate Ecosystems
+
+| Ecosystem / Organization | Languages & Stack | Verified Scale | Technical Scope & Documentation |
+| :--- | :--- | :---: | :--- |
+| **Equivalence System** *(R&D Engine)* | Rust (`81` crates), Python, Protobuf, SQL | `794` files · `170.061` LOC *(git-tracked)* | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Galois, Risch), `mmap`/`O_DIRECT` core, ZK/PQ crypto, gRPC/QUIC → [Equivalence Spec](docs/equivalence-system.md) |
+| **Epix Industries Inc.** *(`2021–2023`)* | Cadence, C# (Unity AR/WebGL), Vue, Three.js, Node.js | `24` repos (`3` public · `21` private) | Gamified digital collectibles platform, Unity iOS/Android/AR apps (`epix-app`, `blury-app`, `enemymetal-game`) & Flow contracts → [Epix Ecosystem](docs/epix-industries-ecosystem.md) |
+
 ---
 
 ## Live Deployments & Public Verification
@@ -35,6 +42,8 @@
   - **Legacy Tact Contract:** [`EQCxvFoxEfHypCd1kfyqGBtrnQQBhxkSdFAyg9p7lL7WBBTh`](https://tonviewer.com/EQCxvFoxEfHypCd1kfyqGBtrnQQBhxkSdFAyg9p7lL7WBBTh)
 - **Open-Source Multi-Asset Standard (`dGoods` — Co-Founding Consortium Member via pixEOS):**  
   [https://github.com/MythicalGames/dgoods](https://github.com/MythicalGames/dgoods)
+- **Epix Industries Inc. GitHub Organization (`3` Public Flow/Cadence Repos + `21` Private Web/Unity/AR Repos):**  
+  [https://github.com/Epix-Industries-Inc](https://github.com/Epix-Industries-Inc) ([`flow-transactions`](https://github.com/Epix-Industries-Inc/flow-transactions), [`epix-contracts`](https://github.com/Epix-Industries-Inc/epix-contracts), [`enemymetal-contracts`](https://github.com/Epix-Industries-Inc/enemymetal-contracts))
 - **Public Technical Briefings & Founder Interviews (`2018–2023`):**  
   [https://www.youtube.com/@pixEOS](https://www.youtube.com/@pixEOS) · *Blockleaders Podcast #28*, *SVK Crypto London*, *Flow × Epix Official AMA*
 - **Security Research & Fuzzing Workbench:**  
@@ -57,4 +66,6 @@
 4. [**Security Auditing, Research Workbench & Formal Methods Summary (`security-audits-ens-gmx.md`)**](docs/security-audits-ens-gmx.md)
 5. [**Full Report — ENS v2 Standalone HCA & Scoped Session Audit (`ens-v2-security-audit.md`)**](docs/ens-v2-security-audit.md)
 6. [**Full Notes — GMTrade (`gmx-solana`) Security Audit & Invariants (`gmx-solana-finding.md`)**](docs/gmx-solana-finding.md)
+7. [**Equivalence System — Exact-Arithmetic Rust Engine & 81-Crate Workspace (`equivalence-system.md`)**](docs/equivalence-system.md)
+8. [**Epix Industries Inc. — Unity C# AR/VR, 3D WebGL & Flow Blockchain Ecosystem (`epix-industries-ecosystem.md`)**](docs/epix-industries-ecosystem.md)
 
