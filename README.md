@@ -16,15 +16,15 @@
 | **GIOIELLERIA CHEOPE** *(Benevento, Italy)* | TypeScript, React Next.js, SQL, CSS | `155` | `21.559` | Live commercial POS, 4C gemology, workshop CRM, Android PDA barcode, `AES-256-GCM`, `scrypt` → [Architecture & Code](docs/cheope-architecture.md) |
 | **ARMAGEDOOM × AETHOS** *(TON Mainnet)* | TypeScript, React, SQL, FunC, Tact, Tolk | `2.016` | `456.983` | Distributed backend, 92 SQL migrations, `HMAC-SHA256`, `3.058` LOC on-chain Tolk/Acton smart contracts → [Live & On-Chain Links](#live-deployments--public-verification) |
 | **AIDEN & DESK-VOICE** *(Linux / Rust)* | Rust, Python, Tauri | `160` | `52.763` | Low-level Linux IPC (`UnixStream`, `D-Bus`), sandboxing, real-time audio DSP (`cpal`, `ndarray`, VAD), `SQLite WAL` → [Rust Source Excerpts](docs/aiden-rust-systems.md) |
-| **FORMAL VERIFICATION** | Rust, Lean 4 | `—` | *Crypto Modules* | Cryptographic verification primitives (`ECDSAVerifier`, `MerkleTree`, ZK/FHE/PQ) and formal proofs → [Security & Formal Methods](docs/security-audits-ens-gmx.md) |
-| **TOTAL PORTFOLIO** | **Multi-Language** | **`2.592`** | **`576.778`** | **Full-Stack Systems, Software Architecture, Applied Cryptography & Forensics** |
+| **EQUIVALENCE SYSTEM** *(Rust, 2025)* | Rust (`81` crates), Python, Protobuf, SQL | `794` | `170.061` | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Risch, Galois), `mmap`/`O_DIRECT` Layer-0, gRPC/QUIC, ZK/PQ crypto & Lean 4 → [Equivalence Spec](docs/equivalence-system.md) |
+| **TOTAL PORTFOLIO** | **Multi-Language** | **`3.386`** | **`746.839`** | **Full-Stack Systems, Symbolic Computation, Applied Cryptography & Forensics** |
 
-### Additional R&D & Corporate Ecosystems
+### Additional Corporate & Audit Ecosystems
 
 | Ecosystem / Organization | Languages & Stack | Verified Scale | Technical Scope & Documentation |
 | :--- | :--- | :---: | :--- |
-| **Equivalence System** *(R&D Engine)* | Rust (`81` crates), Python, Protobuf, SQL | `794` files · `170.061` LOC *(git-tracked)* | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Galois, Risch), `mmap`/`O_DIRECT` core, ZK/PQ crypto, gRPC/QUIC → [Equivalence Spec](docs/equivalence-system.md) |
 | **Epix Industries Inc.** *(`2021–2023`)* | Cadence, C# (Unity AR/WebGL), Vue, Three.js, Node.js | `24` repos (`3` public · `21` private) | Gamified digital collectibles platform, Unity iOS/Android/AR apps (`epix-app`, `blury-app`, `enemymetal-game`) & Flow contracts → [Epix Ecosystem](docs/epix-industries-ecosystem.md) |
+| **Security Research Workbench** *(`2026`)* | Solidity, Rust (`proptest`), Foundry | `113` tracked files | Private responsible-disclosure fuzzing harnesses, invariant verification suites & audit methodology (`delusion-labs/vuln-research`) → [Security Audits](docs/security-audits-ens-gmx.md) |
 
 ---
 
