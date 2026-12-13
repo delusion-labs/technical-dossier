@@ -19,10 +19,11 @@
 | **EQUIVALENCE SYSTEM** *(Rust, 2025)* | Rust (`81` crates), Python, Protobuf, SQL | `794` | `170.061` | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Risch, Galois), `mmap`/`O_DIRECT` Layer-0, gRPC/QUIC, ZK/PQ crypto & Lean 4 → [Equivalence Spec](docs/equivalence-system.md) |
 | **TOTAL PORTFOLIO** | **Multi-Language** | **`3.386`** | **`746.839`** | **Full-Stack Systems, Symbolic Computation, Applied Cryptography & Forensics** |
 
-### Additional Corporate & Audit Ecosystems
+### Additional Corporate, Product & Audit Ecosystems
 
 | Ecosystem / Organization | Languages & Stack | Verified Scale | Technical Scope & Documentation |
 | :--- | :--- | :---: | :--- |
+| **Harmony Box Studio** *(`Dec 2026 — Active Product`)* | Rust (`Tauri v2`), TypeScript `6`, React `19` | `93` files · `14.017` LOC (`142` tests, 3-OS CI) | Native cross-platform DAW harmony instrument (`AppKit` / `Win32 COM` drag FFI, binary SMF validator, `16/34` score-parity rules ported). **Creator/Composer:** Pedro Murino Almeida (`@pedromurinoalmeida`) · **Lead Systems & Product Engineer:** Frederico F. Murino Nogueira → [Architecture Spec](docs/harmony-box-studio.md) |
 | **Epix Industries Inc.** *(`2021–2023`)* | Cadence, C# (Unity AR/WebGL), Vue, Three.js, Node.js | `24` repos (`3` public · `21` private) | Gamified digital collectibles platform, Unity iOS/Android/AR apps (`epix-app`, `blury-app`, `enemymetal-game`) & Flow contracts → [Epix Ecosystem](docs/epix-industries-ecosystem.md) |
 | **Security Research Workbench** *(`2026`)* | Solidity, Rust (`proptest`), Foundry | `113` tracked files | Private responsible-disclosure fuzzing harnesses, invariant verification suites & audit methodology (`delusion-labs/vuln-research`) → [Security Audits](docs/security-audits-ens-gmx.md) |
 
@@ -68,4 +69,5 @@
 6. [**Full Notes — GMTrade (`gmx-solana`) Security Audit & Invariants (`gmx-solana-finding.md`)**](docs/gmx-solana-finding.md)
 7. [**Equivalence System — Exact-Arithmetic Rust Engine & 81-Crate Workspace (`equivalence-system.md`)**](docs/equivalence-system.md)
 8. [**Epix Industries Inc. — Unity C# AR/VR, 3D WebGL & Flow Blockchain Ecosystem (`epix-industries-ecosystem.md`)**](docs/epix-industries-ecosystem.md)
+9. [**Harmony Box Studio — Rust/Tauri v2 Native DAW Instrument & Deterministic Harmony Engine (`harmony-box-studio.md`)**](docs/harmony-box-studio.md)
 
