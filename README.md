@@ -15,9 +15,11 @@
 | **CANONE** *(Digital Forensics Suite)* | TypeScript, JS, Python, Solidity | `261` | `45.473` | Local-first chain of custody (`SHA-256`), `C2PA` / `PRNU`, `.p7m` / PEC `.eml` / WhatsApp extraction, multi-chain forensics → [Architecture Spec](docs/canone-digital-forensics.md) |
 | **GIOIELLERIA CHEOPE** *(Benevento, Italy)* | TypeScript, React Next.js, SQL, CSS | `155` | `21.559` | Live commercial POS, 4C gemology, workshop CRM, Android PDA barcode, `AES-256-GCM`, `scrypt` → [Architecture & Code](docs/cheope-architecture.md) |
 | **ARMAGEDOOM × AETHOS** *(TON Mainnet)* | TypeScript, React, SQL, FunC, Tact, Tolk | `2.016` | `456.983` | Distributed backend, 92 SQL migrations, `HMAC-SHA256`, `3.058` LOC on-chain Tolk/Acton smart contracts → [Live & On-Chain Links](#live-deployments--public-verification) |
-| **AIDEN & DESK-VOICE** *(Linux / Rust)* | Rust, Python, Tauri | `160` | `52.763` | Low-level Linux IPC (`UnixStream`, `D-Bus`), sandboxing, real-time audio DSP (`cpal`, `ndarray`, VAD), `SQLite WAL` → [Rust Source Excerpts](docs/aiden-rust-systems.md) |
+| **BUTTERSAUCE** *(formerly `AIDEN & DESK-VOICE` — **Public OSS**)* | Rust (`10` crates), TypeScript, Python, Tauri 2 | `160`* | `52.763`* | Public open-source local-first Linux desktop agent ([`github.com/delusion-labs/buttersauce`](https://github.com/delusion-labs/buttersauce), `MIT OR Apache-2.0`): `bwrap` sandbox, `LOCAL_ONLY=1` fail-closed, SeqLock/Loom, `SQLite WAL` → [Buttersauce Spec](docs/buttersauce.md) |
 | **EQUIVALENCE SYSTEM** *(Rust, 2025)* | Rust (`81` crates), Python, Protobuf, SQL | `794` | `170.061` | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Risch, Galois), `mmap`/`O_DIRECT` Layer-0, gRPC/QUIC, ZK/PQ crypto & Lean 4 → [Equivalence Spec](docs/equivalence-system.md) |
 | **TOTAL PORTFOLIO** | **Multi-Language** | **`3.386`** | **`746.839`** | **Full-Stack Systems, Symbolic Computation, Applied Cryptography & Forensics** |
+
+<sub>\*Nov 28, 2026 baseline snapshot retained for table continuity. On Dec 27, 2026, `AIDEN & DESK-VOICE` was cleaned up, hardened, and published open source as [**Buttersauce (`v0.1.0-alpha`)**](https://github.com/delusion-labs/buttersauce) (`345` git blobs / `318` source files, `10` Rust crates + Tauri 2 deck, `19.9 MB` slim `.deb`, `~58 MB` idle RSS, `96/100` module eval — see [`docs/buttersauce.md`](docs/buttersauce.md)).</sub>
 
 ### Additional Corporate, Product & Audit Ecosystems
 
@@ -31,6 +33,8 @@
 
 ## Live Deployments & Public Verification
 
+- **Buttersauce (`v0.1.0-alpha` — Public Open-Source Rust + Tauri 2 Linux Desktop Agent):**  
+  [https://github.com/delusion-labs/buttersauce](https://github.com/delusion-labs/buttersauce) *(Dual-licensed `MIT OR Apache-2.0` · Clean-room public export commit `77d1487` · Bubblewrap `bwrap` sandbox, `LOCAL_ONLY=1` fail-closed, Loom-checked SeqLock, `~58 MB` idle RSS, `19.9 MB` slim `.deb` — see [docs/buttersauce.md](docs/buttersauce.md))*
 - **Gioielleria Cheope (Commercial Staging EU — Benevento Client Deployment):**  
   [https://cheope-stage1.fly.dev](https://cheope-stage1.fly.dev) *(V1 operational deployment · Private client repo `github.com/delusion-labs/cheope`, commit `6b8b33b5407f`)*
 - **CANONE (Digital Forensics Staging Workbench — EU Fly.io):**  
@@ -62,7 +66,7 @@
 ## Documentation Index
 
 1. [**Gioielleria Cheope — Monorepo Architecture & AES-256-GCM Security (`cheope-architecture.md`)**](docs/cheope-architecture.md)
-2. [**AIDEN & DESK-VOICE — Rust Systems Workspace & Unix Socket IPC (`aiden-rust-systems.md`)**](docs/aiden-rust-systems.md)
+2. [**Buttersauce (`v0.1.0-alpha`, formerly `AIDEN & DESK-VOICE`) — Public Rust + Tauri 2 Agent (`buttersauce.md`)**](docs/buttersauce.md) *(legacy path [`aiden-rust-systems.md`](docs/aiden-rust-systems.md) redirects here)*
 3. [**CANONE — Local-First Digital Forensics Workbench (`canone-digital-forensics.md`)**](docs/canone-digital-forensics.md)
 4. [**Security Auditing, Research Workbench & Formal Methods Summary (`security-audits-ens-gmx.md`)**](docs/security-audits-ens-gmx.md)
 5. [**Full Report — ENS v2 Standalone HCA & Scoped Session Audit (`ens-v2-security-audit.md`)**](docs/ens-v2-security-audit.md)
