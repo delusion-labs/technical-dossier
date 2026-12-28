@@ -19,12 +19,13 @@
 | **EQUIVALENCE SYSTEM** *(Rust, 2025)* | Rust (`81` crates), Python, Protobuf, SQL | `794` | `170.061` | Exact-rational symbolic algebra (`CAS`, `CAD`, Buchberger, Risch, Galois), `mmap`/`O_DIRECT` Layer-0, gRPC/QUIC, ZK/PQ crypto & Lean 4 → [Equivalence Spec](docs/equivalence-system.md) |
 | **TOTAL PORTFOLIO** | **Multi-Language** | **`3.386`** | **`746.839`** | **Full-Stack Systems, Symbolic Computation, Applied Cryptography & Forensics** |
 
-<sub>\*Nov 28, 2026 baseline snapshot retained for table continuity. On Dec 27, 2026, `AIDEN & DESK-VOICE` was cleaned up, hardened, and published open source as [**Buttersauce (`v0.1.0-alpha`)**](https://github.com/delusion-labs/buttersauce) (`345` git blobs / `318` source files, `10` Rust crates + Tauri 2 deck, `19.9 MB` slim `.deb`, `~58 MB` idle RSS, `96/100` module eval — see [`docs/buttersauce.md`](docs/buttersauce.md)).</sub>
+<sub>\*Nov 28, 2026 baseline snapshot retained for table continuity. On Dec 27–28, 2026, `AIDEN & DESK-VOICE` was hardened and published open source as [**Buttersauce (`v0.1.0-alpha`)**](https://github.com/delusion-labs/buttersauce) (`a4f5b3d`: `367` git blobs / `336` source files, `10` Rust crates + Tauri 2 deck, `20.2 MB` slim `.deb`, `57.3 MB` idle RSS, `100/100` module eval — see [`docs/buttersauce.md`](docs/buttersauce.md)).</sub>
 
 ### Additional Corporate, Product & Audit Ecosystems
 
 | Ecosystem / Organization | Languages & Stack | Verified Scale | Technical Scope & Documentation |
 | :--- | :--- | :---: | :--- |
+| **Buttersauce Vault** *(`Dec 2026 — Private Repo`)* | Rust (`4` crates, `Tauri 2`), SQLite, `rustls`, `bwrap` | `86` files · `21.068` LOC (`70` Rust tests, `e0cd752`) | Privilege-separated local credential-injection broker (`_bsvault` daemon, phantom-token TLS proxy, tripwire kill, SSH agent/tunnel proxy, signed org policies, SIEM, Ed25519 paired-device approval verifier) → [Architecture Spec](docs/buttersauce-vault.md) |
 | **Harmony Box Studio** *(`Dec 2026 — Active Product`)* | Rust (`Tauri v2`), TypeScript `6`, React `19` | `93` files · `14.017` LOC (`142` tests, 3-OS CI) | Native cross-platform DAW harmony instrument (`AppKit` / `Win32 COM` drag FFI, binary SMF validator, `16/34` score-parity rules ported). **Creator/Composer:** Pedro Murino Almeida (`@pedromurinoalmeida`) · **Lead Systems & Product Engineer:** Frederico F. Murino Nogueira → [Architecture Spec](docs/harmony-box-studio.md) |
 | **Epix Industries Inc.** *(`2021–2023`)* | Cadence, C# (Unity AR/WebGL), Vue, Three.js, Node.js | `24` repos (`3` public · `21` private) | Gamified digital collectibles platform, Unity iOS/Android/AR apps (`epix-app`, `blury-app`, `enemymetal-game`) & Flow contracts → [Epix Ecosystem](docs/epix-industries-ecosystem.md) |
 | **Security Research Workbench** *(`2026`)* | Solidity, Rust (`proptest`), Foundry | `113` tracked files | Private responsible-disclosure fuzzing harnesses, invariant verification suites & audit methodology (`delusion-labs/vuln-research`) → [Security Audits](docs/security-audits-ens-gmx.md) |
@@ -34,7 +35,7 @@
 ## Live Deployments & Public Verification
 
 - **Buttersauce (`v0.1.0-alpha` — Public Open-Source Rust + Tauri 2 Linux Desktop Agent):**  
-  [https://github.com/delusion-labs/buttersauce](https://github.com/delusion-labs/buttersauce) *(Dual-licensed `MIT OR Apache-2.0` · Clean-room public export commit `77d1487` · Bubblewrap `bwrap` sandbox, `LOCAL_ONLY=1` fail-closed, Loom-checked SeqLock, `~58 MB` idle RSS, `19.9 MB` slim `.deb` — see [docs/buttersauce.md](docs/buttersauce.md))*
+  [https://github.com/delusion-labs/buttersauce](https://github.com/delusion-labs/buttersauce) *(Dual-licensed `MIT OR Apache-2.0` · Commit `a4f5b3d`, `2026-12-28` · Bubblewrap `bwrap` sandbox, `LOCAL_ONLY=1` fail-closed, Wayland/X11 Vision Firewall, `sqlite-vec v0.1.9`, modular `aasist.onnx` voice add-on, `buttersauce-vault` live integration, `57.3 MB` idle RSS, `20.2 MB` slim `.deb`, `100/100` module eval — see [docs/buttersauce.md](docs/buttersauce.md))*
 - **Gioielleria Cheope (Commercial Staging EU — Benevento Client Deployment):**  
   [https://cheope-stage1.fly.dev](https://cheope-stage1.fly.dev) *(V1 operational deployment · Private client repo `github.com/delusion-labs/cheope`, commit `6b8b33b5407f`)*
 - **CANONE (Digital Forensics Staging Workbench — EU Fly.io):**  
@@ -74,4 +75,5 @@
 7. [**Equivalence System — Exact-Arithmetic Rust Engine & 81-Crate Workspace (`equivalence-system.md`)**](docs/equivalence-system.md)
 8. [**Epix Industries Inc. — Unity C# AR/VR, 3D WebGL & Flow Blockchain Ecosystem (`epix-industries-ecosystem.md`)**](docs/epix-industries-ecosystem.md)
 9. [**Harmony Box Studio — Rust/Tauri v2 Native DAW Instrument & Deterministic Harmony Engine (`harmony-box-studio.md`)**](docs/harmony-box-studio.md)
+10. [**Buttersauce Vault (`bsv`) — Privilege-Separated Credential-Injection Broker & Paired-Device Approval (`buttersauce-vault.md`)**](docs/buttersauce-vault.md)
 
